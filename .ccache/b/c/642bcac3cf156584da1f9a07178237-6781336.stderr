@@ -1,0 +1,8 @@
+../../../openair2/LAYER2/NR_MAC_gNB/gNB_scheduler_dlsch.c: In function ‘nr_update_slice_policy’:
+../../../openair2/LAYER2/NR_MAC_gNB/gNB_scheduler_dlsch.c:656:12: warning: comparison between pointer and integer
+  656 |     if (sd == NULL) {
+      |            ^~
+At top level:
+../../../openair2/LAYER2/NR_MAC_gNB/gNB_scheduler_dlsch.c:1205:13: warning: ‘pf_dl’ defined but not used [-Wunused-function]
+ 1205 | static void pf_dl(module_id_t module_id,
+      |             ^~~~~
